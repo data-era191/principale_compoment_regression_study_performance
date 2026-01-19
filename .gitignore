@@ -1,0 +1,6 @@
+.ipynb_checkpoints
+mlruns 
+__init__.cpython-312.pyc
+test_data_pyjags.cpython-312.pyc
+test_data_pyro.cpython-312.pyc
+test_data_pystan.cpython-312.pyc
